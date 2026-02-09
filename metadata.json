@@ -1,0 +1,7 @@
+{
+  "name": "Socorrismo Aqualandia - Gestión",
+  "description": "Aplicación profesional para la gestión de cursos de socorrismo, seguimiento de alumnos y agenda de formación.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
